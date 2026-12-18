@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#04101f"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<ellipse cx="120" cy="112" rx="86" ry="70" fill="none" stroke="#fbbf24" stroke-width="3" opacity="0.8" transform="rotate(-18 120 112)"/>
+<ellipse cx="120" cy="112" rx="62" ry="50" fill="none" stroke="#a78bfa" stroke-width="3" opacity="0.9" transform="rotate(-18 120 112)"/>
+<ellipse cx="120" cy="112" rx="40" ry="32" fill="none" stroke="#7dd3fc" stroke-width="3.5" transform="rotate(-18 120 112)"/>
+<circle cx="120" cy="112" r="21" fill="#0b3a5c" stroke="#7dd3fc" stroke-width="2.5"/>
+<path d="M106 104 Q120 95 134 106 Q126 116 113 113 Q104 111 106 104" fill="#38bdf8"/>
+<circle cx="172" cy="66" r="7" fill="#7dd3fc" stroke="#eaf7ff" stroke-width="2"/>
+<circle cx="58" cy="140" r="5" fill="#fbbf24" stroke="#eaf7ff" stroke-width="2"/>
+<text x="120" y="212" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#eaf7ff">ARA 1400</text>
+</svg>
